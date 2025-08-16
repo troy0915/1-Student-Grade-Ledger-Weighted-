@@ -1,0 +1,7 @@
+C:\Users\HP\source\repos\1) Student Grade Ledger (Weighted)\obj\Debug\1) Student Grade Ledger (Weighted).csproj.AssemblyReference.cache
+C:\Users\HP\source\repos\1) Student Grade Ledger (Weighted)\obj\Debug\1) Student Grade Ledger (Weighted).csproj.CoreCompileInputs.cache
+C:\Users\HP\source\repos\1) Student Grade Ledger (Weighted)\bin\Debug\1) Student Grade Ledger (Weighted).exe.config
+C:\Users\HP\source\repos\1) Student Grade Ledger (Weighted)\bin\Debug\1) Student Grade Ledger (Weighted).exe
+C:\Users\HP\source\repos\1) Student Grade Ledger (Weighted)\bin\Debug\1) Student Grade Ledger (Weighted).pdb
+C:\Users\HP\source\repos\1) Student Grade Ledger (Weighted)\obj\Debug\1) Student Grade Ledger (Weighted).exe
+C:\Users\HP\source\repos\1) Student Grade Ledger (Weighted)\obj\Debug\1) Student Grade Ledger (Weighted).pdb
